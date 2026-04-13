@@ -1,0 +1,99 @@
+@charset "UTF-8";
+
+
+.fonte01 {
+  font-family: "Fonte_texto", cursive;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+.versao_normal {
+  font-family: "versao_normal", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.versao_bold {
+  font-family: "versao_bold", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.versao_bolder {
+  font-family: "versao_bolde", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: black;
+    text-align: center;
+    color: white;
+    padding: 50px;
+}
+header > h1{
+    font-family: "versao_bolde", sans-serif;
+    font-size: 4em;
+    font-variant: small-caps;
+}
+a{
+    color: white;
+    text-decoration: none;
+} 
+a:hover{
+    text-decoration: underline;
+}
+
+main > section > p{
+    display: block;
+    margin: 40px 0px 0px 15px;
+    font-family: "Fonte_texto", cursive;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 1.5em;
+}
+
+section{
+    padding-bottom: 10Vh;
+    padding-top: 10vh;
+    line-height: 3em;
+}
+
+#imagem01{
+    background: transparent url(imagens/background001.jpg) right center fixed;
+    background-size: cover;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.5);
+    min-width: 450px;
+}
+
+#imagem02{
+    background: transparent url(imagens/background002.jpg) right center fixed;
+    background-size: cover;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.63);
+}
+.imagem > p{
+    display: inline-block;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.562);
+    min-width: 30vw;
+    padding: 10px;
+    border-radius: 5px;
+    text-shadow: 1px 1px 1px rgba(255, 255, 255, 0.315);
+}
+footer{
+    width: 100%;
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 1em;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 15px
+}
+footer > p{
+    padding: 10px;
+}
